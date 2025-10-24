@@ -1,0 +1,50 @@
+body {
+  background: radial-gradient(circle at center, #111, #000);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.hub-title {
+  margin-top: 30px;
+  font-size: 2.5rem;
+  text-shadow: 0 0 15px cyan, 0 0 30px blue;
+}
+
+.portal-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin: 60px auto;
+  width: 80%;
+}
+
+.portal {
+  padding: 30px;
+  border: 3px solid transparent;
+  border-radius: 20px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: linear-gradient(45deg, #222, #333);
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.4);
+}
+
+.portal:hover {
+  transform: scale(1.1);
+  border-image: linear-gradient(90deg, cyan, magenta, yellow) 1;
+  box-shadow: 0 0 25px cyan, 0 0 50px magenta;
+}
+
+/* Warp Canvas for transitions */
+#warpCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
